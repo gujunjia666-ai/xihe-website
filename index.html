@@ -8,14 +8,17 @@
     <link rel="stylesheet" href="css/style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <!-- Font Awesome 图标库 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- AOS 动画库 -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
 </head>
 <body>
     <!-- 导航栏 -->
     <nav class="navbar">
         <div class="container">
             <div class="logo">
-                <span class="logo-text">熹禾</span>
-                <span class="logo-en">HumanHarmony</span>
+                <img src="images/logo.png" alt="熹禾" class="logo-img">
             </div>
             <ul class="nav-links">
                 <li><a href="#solutions">解决方案</a></li>
@@ -33,9 +36,10 @@
 
     <!-- 第一屏：英雄区 -->
     <section class="hero">
-        <div class="hero-bg"></div>
+        <div class="hero-bg" style="background-image: url('images/hero-bg.jpg');"></div>
+        <div class="hero-overlay"></div>
         <div class="container">
-            <div class="hero-content">
+            <div class="hero-content" data-aos="fade-right" data-aos-duration="1000">
                 <h1 class="hero-title">
                     让每一家连锁餐厅<br>
                     都<span class="highlight">用人安心</span>、<span class="highlight">算账清晰</span>
@@ -43,22 +47,29 @@
                 <p class="hero-subtitle">熹禾 —— 连锁餐饮人力风险与成本管控专家</p>
                 <p class="hero-slogan">助力人与组织共生长</p>
                 <div class="hero-cta">
-                    <a href="#contact" class="btn btn-primary">立即预约诊断</a>
-                    <a href="#solutions" class="btn btn-outline">了解解决方案</a>
+                    <a href="#contact" class="btn btn-primary">
+                        <i class="fas fa-calendar-check"></i> 立即预约诊断
+                    </a>
+                    <a href="#solutions" class="btn btn-outline">
+                        <i class="fas fa-lightbulb"></i> 了解解决方案
+                    </a>
                 </div>
             </div>
-            <div class="hero-visual">
+            <div class="hero-visual" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="200">
                 <div class="hero-card">
                     <div class="stat-item">
-                        <span class="stat-number">70%</span>
+                        <i class="fas fa-shield-alt stat-icon"></i>
+                        <span class="stat-number" data-target="70">0</span><span class="stat-unit">%</span>
                         <span class="stat-label">降低用工风险</span>
                     </div>
                     <div class="stat-item">
-                        <span class="stat-number">75%</span>
+                        <i class="fas fa-rocket stat-icon"></i>
+                        <span class="stat-number" data-target="75">0</span><span class="stat-unit">%</span>
                         <span class="stat-label">提升核算效率</span>
                     </div>
                     <div class="stat-item">
-                        <span class="stat-number">15-25%</span>
+                        <i class="fas fa-chart-line stat-icon"></i>
+                        <span class="stat-number" data-target="15">0</span><span class="stat-unit">-25%</span>
                         <span class="stat-label">优化人力成本</span>
                     </div>
                 </div>
@@ -73,40 +84,47 @@
     <!-- 第二屏：痛点区 -->
     <section class="pain-points" id="pain">
         <div class="container">
-            <h2 class="section-title">餐饮老板，您是否正为此<span class="highlight">夜不能寐</span>？</h2>
+            <h2 class="section-title" data-aos="fade-up">餐饮老板，您是否正为此<span class="highlight">夜不能寐</span>？</h2>
             <div class="pain-cards">
-                <div class="pain-card">
-                    <div class="pain-icon">⚠️</div>
+                <div class="pain-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="pain-icon">
+                        <i class="fas fa-exclamation-triangle"></i>
+                    </div>
                     <h3>风险无处不在</h3>
                     <ul>
-                        <li>劳动仲裁赔款不断</li>
-                        <li>社保稽查越来越严</li>
-                        <li>加班费计算错误引发群体事件</li>
+                        <li><i class="fas fa-check"></i> 劳动仲裁赔款不断</li>
+                        <li><i class="fas fa-check"></i> 社保稽查越来越严</li>
+                        <li><i class="fas fa-check"></i> 加班费计算错误引发群体事件</li>
                     </ul>
                     <div class="pain-tag">风险触发</div>
                 </div>
-                <div class="pain-card">
-                    <div class="pain-icon">📊</div>
+                <div class="pain-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="pain-icon">
+                        <i class="fas fa-chart-bar"></i>
+                    </div>
                     <h3>成本糊涂账</h3>
                     <ul>
-                        <li>多工种工资混杂，算薪复杂易错</li>
-                        <li>无票支出多，财务处理棘手</li>
-                        <li>看似省钱，实则埋下大雷</li>
+                        <li><i class="fas fa-check"></i> 多工种工资混杂，算薪复杂易错</li>
+                        <li><i class="fas fa-check"></i> 无票支出多，财务处理棘手</li>
+                        <li><i class="fas fa-check"></i> 看似省钱，实则埋下大雷</li>
                     </ul>
                     <div class="pain-tag">成本失控</div>
                 </div>
-                <div class="pain-card">
-                    <div class="pain-icon">💔</div>
+                <div class="pain-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="pain-icon">
+                        <i class="fas fa-heart-broken"></i>
+                    </div>
                     <h3>激励如撒胡椒面</h3>
                     <ul>
-                        <li>福利发了，员工没感觉</li>
-                        <li>奖金给了，团队没士气</li>
-                        <li>员工归属感弱，流失率高</li>
+                        <li><i class="fas fa-check"></i> 福利发了，员工没感觉</li>
+                        <li><i class="fas fa-check"></i> 奖金给了，团队没士气</li>
+                        <li><i class="fas fa-check"></i> 员工归属感弱，流失率高</li>
                     </ul>
                     <div class="pain-tag">激励失效</div>
                 </div>
             </div>
-            <p class="pain-conclusion">
+            <p class="pain-conclusion" data-aos="fade-up" data-aos-delay="400">
+                <i class="fas fa-bolt"></i>
                 <strong>核心矛盾：</strong>高速扩张的野心，被脆弱混乱的人力管理所拖累
             </p>
         </div>
@@ -116,26 +134,34 @@
     <section class="positioning">
         <div class="container">
             <div class="positioning-content">
-                <h2 class="section-title">我们的答案</h2>
-                <p class="positioning-tagline">不止于工具，我们是您的<span class="highlight">"人力财务官"</span></p>
-                <p class="positioning-desc">
+                <h2 class="section-title" data-aos="fade-up">我们的答案</h2>
+                <p class="positioning-tagline" data-aos="fade-up" data-aos-delay="100">
+                    不止于工具，我们是您的<span class="highlight">"人力财务官"</span>
+                </p>
+                <p class="positioning-desc" data-aos="fade-up" data-aos-delay="200">
                     我们像您的财务官管控资金一样，为您管控人力风险与人力成本
                 </p>
                 <div class="positioning-model">
-                    <div class="model-item">
-                        <div class="model-icon">💻</div>
+                    <div class="model-item" data-aos="zoom-in" data-aos-delay="300">
+                        <div class="model-icon">
+                            <i class="fas fa-laptop-code"></i>
+                        </div>
                         <h4>技术系统</h4>
                         <p>将合规逻辑与餐饮场景植入系统，固化流程</p>
                     </div>
-                    <div class="model-plus">+</div>
-                    <div class="model-item">
-                        <div class="model-icon">🍜</div>
+                    <div class="model-plus"><i class="fas fa-plus"></i></div>
+                    <div class="model-item" data-aos="zoom-in" data-aos-delay="400">
+                        <div class="model-icon">
+                            <i class="fas fa-utensils"></i>
+                        </div>
                         <h4>餐饮Know-How</h4>
                         <p>源于数百家门店的服务实践，懂您的行话与痛点</p>
                     </div>
-                    <div class="model-plus">+</div>
-                    <div class="model-item">
-                        <div class="model-icon">🤝</div>
+                    <div class="model-plus"><i class="fas fa-plus"></i></div>
+                    <div class="model-item" data-aos="zoom-in" data-aos-delay="500">
+                        <div class="model-icon">
+                            <i class="fas fa-handshake"></i>
+                        </div>
                         <h4>专属服务</h4>
                         <p>不是客服，是您的外脑人力顾问，陪伴成长</p>
                     </div>
@@ -147,63 +173,66 @@
     <!-- 第四屏：解决方案 -->
     <section class="solutions" id="solutions">
         <div class="container">
-            <h2 class="section-title">三大场景化解决方案</h2>
-            <p class="section-subtitle">精准匹配您的不同发展阶段</p>
+            <h2 class="section-title" data-aos="fade-up">三大场景化解决方案</h2>
+            <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">精准匹配您的不同发展阶段</p>
             <div class="solution-cards">
-                <div class="solution-card">
+                <div class="solution-card" data-aos="fade-up" data-aos-delay="200">
                     <div class="solution-header solution-blue">
-                        <span class="solution-icon">🛡️</span>
+                        <span class="solution-icon"><i class="fas fa-shield-alt"></i></span>
                         <h3>安店宝</h3>
                         <p class="solution-target">适用：5-50家门店</p>
                     </div>
                     <div class="solution-body">
                         <p class="solution-desc">为高速扩张期的您，筑牢风险防火墙</p>
                         <div class="solution-features">
-                            <div class="feature">✓ 人事风险管控云</div>
-                            <div class="feature">✓ 电子合同</div>
-                            <div class="feature">✓ 民主程序SOP</div>
-                            <div class="feature">✓ 门店风险巡检服务</div>
+                            <div class="feature"><i class="fas fa-check-circle"></i> 人事风险管控云</div>
+                            <div class="feature"><i class="fas fa-check-circle"></i> 电子合同</div>
+                            <div class="feature"><i class="fas fa-check-circle"></i> 民主程序SOP</div>
+                            <div class="feature"><i class="fas fa-check-circle"></i> 门店风险巡检服务</div>
                         </div>
                         <div class="solution-value">
+                            <i class="fas fa-star"></i>
                             <strong>核心价值：</strong>系统化规避90%以上劳动纠纷
                         </div>
                     </div>
                 </div>
-                <div class="solution-card featured">
+                <div class="solution-card featured" data-aos="fade-up" data-aos-delay="300">
                     <div class="solution-badge">热门推荐</div>
-                    <div class="solution-header solution-orange">
-                        <span class="solution-icon">💰</span>
+                    <div class="solution-header solution-gradient">
+                        <span class="solution-icon"><i class="fas fa-coins"></i></span>
                         <h3>省心薪</h3>
                         <p class="solution-target">适用：50+家门店</p>
                     </div>
                     <div class="solution-body">
                         <p class="solution-desc">为规模化经营的您，算清每一笔人力账</p>
                         <div class="solution-features">
-                            <div class="feature">✓ 复杂薪酬结算中心</div>
-                            <div class="feature">✓ 人事风险管控云</div>
-                            <div class="feature">✓ 灵工合规结算</div>
-                            <div class="feature">✓ 多店多工种核算</div>
+                            <div class="feature"><i class="fas fa-check-circle"></i> 复杂薪酬结算中心</div>
+                            <div class="feature"><i class="fas fa-check-circle"></i> 人事风险管控云</div>
+                            <div class="feature"><i class="fas fa-check-circle"></i> 灵工合规结算</div>
+                            <div class="feature"><i class="fas fa-check-circle"></i> 多店多工种核算</div>
                         </div>
                         <div class="solution-value">
+                            <i class="fas fa-star"></i>
                             <strong>核心价值：</strong>发薪效率提升80%，计算错误归零
                         </div>
                     </div>
                 </div>
-                <div class="solution-card">
+                <div class="solution-card" data-aos="fade-up" data-aos-delay="400">
                     <div class="solution-header solution-green">
-                        <span class="solution-icon">🎁</span>
+                        <span class="solution-icon"><i class="fas fa-gift"></i></span>
                         <h3>激励通</h3>
                         <p class="solution-target">适用：品牌突破期</p>
                     </div>
                     <div class="solution-body">
                         <p class="solution-desc">为寻求突破的您，把钱花在刀刃上</p>
                         <div class="solution-features">
-                            <div class="feature">✓ 智能激励中心</div>
-                            <div class="feature">✓ 弹性福利平台</div>
-                            <div class="feature">✓ 无票支出合规化</div>
-                            <div class="feature">✓ 人效优化方案</div>
+                            <div class="feature"><i class="fas fa-check-circle"></i> 智能激励中心</div>
+                            <div class="feature"><i class="fas fa-check-circle"></i> 弹性福利平台</div>
+                            <div class="feature"><i class="fas fa-check-circle"></i> 无票支出合规化</div>
+                            <div class="feature"><i class="fas fa-check-circle"></i> 人效优化方案</div>
                         </div>
                         <div class="solution-value">
+                            <i class="fas fa-star"></i>
                             <strong>核心价值：</strong>提升人效，合规降本15-25%
                         </div>
                     </div>
@@ -215,40 +244,56 @@
     <!-- 第五屏：核心优势 -->
     <section class="advantages" id="advantages">
         <div class="container">
-            <h2 class="section-title">我们的独特优势</h2>
-            <p class="section-subtitle">深植餐饮基因，懂您的每一个痛点</p>
+            <h2 class="section-title" data-aos="fade-up">我们的独特优势</h2>
+            <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">深植餐饮基因，懂您的每一个痛点</p>
             <div class="advantage-grid">
-                <div class="advantage-item">
-                    <div class="advantage-icon">🎯</div>
+                <div class="advantage-item" data-aos="fade-up" data-aos-delay="200">
+                    <div class="advantage-icon">
+                        <i class="fas fa-bullseye"></i>
+                    </div>
                     <h4>懂行的系统</h4>
                     <p>预设餐饮岗位、排班规则、提成模板<br>非通用软件改造</p>
                 </div>
-                <div class="advantage-item">
-                    <div class="advantage-icon">🔄</div>
+                <div class="advantage-item" data-aos="fade-up" data-aos-delay="300">
+                    <div class="advantage-icon">
+                        <i class="fas fa-sync-alt"></i>
+                    </div>
                     <h4>闭环的风控</h4>
                     <p>从制度设计到过程执行<br>再到争议应对，全程闭环</p>
                 </div>
-                <div class="advantage-item">
-                    <div class="advantage-icon">🚀</div>
+                <div class="advantage-item" data-aos="fade-up" data-aos-delay="400">
+                    <div class="advantage-icon">
+                        <i class="fas fa-rocket"></i>
+                    </div>
                     <h4>落地的服务</h4>
                     <p>不只是软件账号<br>更有自查清单、季度风险报告</p>
                 </div>
-                <div class="advantage-item">
-                    <div class="advantage-icon">✅</div>
+                <div class="advantage-item" data-aos="fade-up" data-aos-delay="500">
+                    <div class="advantage-icon">
+                        <i class="fas fa-check-double"></i>
+                    </div>
                     <h4>成功的验证</h4>
                     <p>已服务全国连锁品牌<br>覆盖门店超数百家</p>
                 </div>
             </div>
             
-            <div class="data-section">
-                <h3 class="data-title">客户见证</h3>
+            <div class="data-section" data-aos="fade-up" data-aos-delay="600">
+                <h3 class="data-title"><i class="fas fa-comments"></i> 客户见证</h3>
                 <div class="testimonials">
                     <div class="testimonial">
-                        <p class="quote">"用了熹禾的'省心薪'，30家店4种用工类型，原来月度算薪要熬通宵，现在系统3小时全部自动完成。"</p>
+                        <p class="quote">
+                            <i class="fas fa-quote-left"></i>
+                            用了熹禾的'省心薪'，30家店4种用工类型，原来月度算薪要熬通宵，现在系统3小时全部自动完成。
+                            <i class="fas fa-quote-right"></i>
+                        </p>
                         <p class="author">—— 某连锁火锅区域负责人</p>
                     </div>
                     <div class="testimonial">
-                        <p class="quote">"'安店宝'帮我们规范了所有门店的入职离职流程，一年下来，劳务纠纷从十几起降到零。"</p>
+                        <p class="quote">
+                            <i class="fas fa-quote-left"></i>
+                            '安店宝'帮我们规范了所有门店的入职离职流程，一年下来，劳务纠纷从十几起降到零。
+                            <i class="fas fa-quote-right"></i>
+                        </p>
                         <p class="author">—— 某烘焙品牌创始人</p>
                     </div>
                 </div>
@@ -260,38 +305,42 @@
     <section class="contact" id="contact">
         <div class="container">
             <div class="contact-content">
-                <h2 class="section-title">携手熹禾</h2>
-                <p class="contact-tagline">开启精效人力管理新时代</p>
-                <p class="contact-promise">
+                <h2 class="section-title" data-aos="fade-up">携手熹禾</h2>
+                <p class="contact-tagline" data-aos="fade-up" data-aos-delay="100">开启精效人力管理新时代</p>
+                <p class="contact-promise" data-aos="fade-up" data-aos-delay="200">
                     做您最可靠、最懂行的"人力财务官"<br>
                     让您聚焦菜品与服务，将人的难题交给我们
                 </p>
                 <div class="contact-cta">
-                    <div class="cta-item">
-                        <span class="cta-icon">📄</span>
+                    <div class="cta-item" data-aos="fade-up" data-aos-delay="300">
+                        <span class="cta-icon"><i class="fas fa-file-alt"></i></span>
                         <h4>免费获取</h4>
                         <p>《连锁餐饮企业人力风险自查白皮书》</p>
-                        <a href="#" class="btn btn-outline-light">立即领取</a>
+                        <a href="#" class="btn btn-outline-light">
+                            <i class="fas fa-download"></i> 立即领取
+                        </a>
                     </div>
-                    <div class="cta-item">
-                        <span class="cta-icon">🔍</span>
+                    <div class="cta-item" data-aos="fade-up" data-aos-delay="400">
+                        <span class="cta-icon"><i class="fas fa-search"></i></span>
                         <h4>预约诊断</h4>
                         <p>1小时人力健康度线上诊断</p>
-                        <a href="#" class="btn btn-primary">立即预约</a>
+                        <a href="#" class="btn btn-primary">
+                            <i class="fas fa-calendar-alt"></i> 立即预约
+                        </a>
                     </div>
                 </div>
                 <div class="contact-info">
                     <div class="info-item">
-                        <span class="info-icon">🌐</span>
-                        <span>www.humanharmony.com</span>
+                        <span class="info-icon"><i class="fas fa-globe"></i></span>
+                        <span>www.humanharmony.cn</span>
                     </div>
                     <div class="info-item">
-                        <span class="info-icon">📞</span>
+                        <span class="info-icon"><i class="fas fa-phone-alt"></i></span>
                         <span>400-XXX-XXXX</span>
                     </div>
                     <div class="info-item">
-                        <span class="info-icon">📧</span>
-                        <span>contact@humanharmony.com</span>
+                        <span class="info-icon"><i class="fas fa-envelope"></i></span>
+                        <span>contact@humanharmony.cn</span>
                     </div>
                 </div>
             </div>
@@ -303,27 +352,24 @@
         <div class="container">
             <div class="footer-content">
                 <div class="footer-brand">
-                    <div class="logo">
-                        <span class="logo-text">熹禾</span>
-                        <span class="logo-en">HumanHarmony</span>
-                    </div>
+                    <img src="images/logo.png" alt="熹禾" class="footer-logo">
                     <p>助力人与组织共生长</p>
                 </div>
                 <div class="footer-links">
                     <div class="footer-col">
-                        <h5>产品中心</h5>
+                        <h5><i class="fas fa-box"></i> 产品中心</h5>
                         <a href="#">安店宝</a>
                         <a href="#">省心薪</a>
                         <a href="#">激励通</a>
                     </div>
                     <div class="footer-col">
-                        <h5>行业资讯</h5>
+                        <h5><i class="fas fa-newspaper"></i> 行业资讯</h5>
                         <a href="#">政策解读</a>
                         <a href="#">行业洞察</a>
                         <a href="#">案例分享</a>
                     </div>
                     <div class="footer-col">
-                        <h5>关于我们</h5>
+                        <h5><i class="fas fa-info-circle"></i> 关于我们</h5>
                         <a href="#">公司介绍</a>
                         <a href="#">加入我们</a>
                         <a href="#">联系我们</a>
@@ -331,11 +377,21 @@
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2026 熹禾 HumanHarmony. All rights reserved.</p>
+                <p>&copy; 2026 熹禾 HumanHarmony. All rights reserved. | 
+                    <a href="#">隐私政策</a> | 
+                    <a href="#">服务条款</a>
+                </p>
             </div>
         </div>
     </footer>
 
+    <!-- 返回顶部按钮 -->
+    <a href="#" class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <!-- AOS 动画库 -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script src="js/main.js"></script>
 </body>
 </html>
